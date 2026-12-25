@@ -270,7 +270,7 @@
       .map(
         (src, i) => `
       <div class="gallery__item" data-index="${i}" data-cursor="مشاهده">
-        <img src="${src}" alt="نمونه‌کار هلدینگ گیتی‌پسند" loading="lazy">
+        <img src="${src}" alt="نمونه‌کار هلدینگ بنا سازان گیتی پسند" loading="lazy">
       </div>`
       )
       .join('');
@@ -284,7 +284,7 @@
     const open = (i) => {
       current = i;
       lbImage.src = galleryItems[i];
-      lbImage.alt = 'نمونه‌کار هلدینگ گیتی‌پسند';
+      lbImage.alt = 'نمونه‌کار هلدینگ بنا سازان گیتی پسند';
       lightbox.classList.add('is-open');
       document.body.style.overflow = 'hidden';
     };
